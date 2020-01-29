@@ -5,7 +5,7 @@ Three caveats to these notes:
 
 # During the sessions (aka live)
 
-The discussions sessions went very well. None of them happened like the planning, but they happened. They did happen, and it was 5 to 10x of any other conference I've attended. Either there is one presenter and everyone leaves. Or there is 1 presenter and a line of serfs asking questions of the royalty on the dais. 
+The discussions sessions went very well. None of them happened like the planning, but they happened. They did happen, and it was 5 to 10x of any other conference I've attended. Either there is one presenter and everyone listens. Or there is 1 presenter and a line of serfs asking questions of the royalty on the dais. 
 
 In the sessions, between 3 and 8 people offered comments, not to the speaker, but to the audience. That experience was very, very different. The vision was that 15 or 20% of the audience would come to the front to participate, and it was not that much. However, 6 to 12% is way more than most conferences. And while the reality did not meet the ideal, it was good, very good. 
 
