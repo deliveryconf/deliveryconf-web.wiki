@@ -1,5 +1,5 @@
 # DeliveryConf Wiki
 
-### DeliveryConf 2020 Seattle
+## DeliveryConf 2020 Seattle
 
 * Notes on the conference format
