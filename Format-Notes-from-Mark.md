@@ -15,7 +15,7 @@ The plan envisioned 30 seconds of sharing. Given that the discussion participant
 
 I did listen to some discussion recordings. I wanted the quote from Dave Farley about when I said there was a commit phase and an acceptance phase, I meant that in the strict, prescriptive sense. That recorded discussion (after Brian Niles presentation) is compelling. I liked listening to it. I liked that there were some new (to me) voices: Saleem and the woman from Armory talking about spinnaker. 
 
-But more in sessions that did not have well-known-name Brian as the speaker, lots of voices where heard, and they were not conference presenters being blow-hards. The voices in discussion after the Liatrio sponsored presentation were genuine DevOps peasants. The riff-raff. People not working at VC funded unicorns-to-be or startups on track to be bought by unicorns. They were people. 
+But more so in sessions that did not have a well-known-name like Brian as the speaker, lots of voices where heard. And they were not conference presenters being blow-hards. (more time in front of a mic! Yay!) The voices in discussion after the Liatrio sponsored presentation were genuine DevOps peasants. The riff-raff. People not working at VC funded unicorns-to-be or startups on track to be bought by unicorns. They were people. 
 
 Liked that the discussion portion returned power to the people. 
 
